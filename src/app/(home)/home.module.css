@@ -1,0 +1,3 @@
+@reference 'tailwindcss';
+
+.main-content { @apply w-full h-full; }

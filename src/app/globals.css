@@ -1,26 +1,62 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --night-gradient: radial-gradient(circle at 20% 10%, #900c71, #120349 150%);
+  --day-gradient: radial-gradient(circle at 20% 10%, #67a0e1, #9a0a79 150%);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@theme {
+  --color-night: #09182c;
+  --color-day: #015a90;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.main { @apply w-screen h-screen p-4; }
+
+.wrapper { @apply rounded-3xl flex flex-col w-full h-full; }
+
+.navbar-top { @apply flex w-full h-20 min-h-20 absolute z-50; }
+
+.top-menu { @apply w-115 min-w-115 h-full rounded-bl-3xl pb-4 pl-4; }
+
+.top-menu::before, .top-menu::after {
+  content: " ";
+  @apply h-5 w-5 block absolute;
+  clip-path: shape(
+    from 0% 0%,
+    line to 100% 0%,
+    line to 100% 100%,
+    curve to 0% 0% with 100% 0%
+  );
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.top-menu::before { @apply -ml-9; }
+
+.top-menu::after { @apply ml-106 mt-4; }
+
+.dark-bg { @apply backdrop-blur-lg bg-night; }
+
+.navbar-left { @apply h-full w-20 min-w-20 flex flex-col absolute z-10; }
+
+.down-menu { @apply rounded-tr-3xl w-full min-h-100 h-100 pt-4 pr-4; }
+
+.down-menu::before, .down-menu::after {
+  content: " ";
+  @apply h-5 w-5 block absolute;
+  clip-path: shape(
+    from 0% 0%,
+    line to 0% 100%,
+    line to 100% 100%,
+    curve to 0% 0% with 0% 100%
+  );
+}
+
+.down-menu::before { @apply -mt-9; }
+
+.down-menu::after { @apply ml-20 mt-91; }
+
+.image,
+.down-menu::before, .down-menu::after,
+.top-menu::before, .top-menu::after,
+.global-tiles::before, .global-tiles::after {
+  background: var(--night-gradient) fixed;
 }

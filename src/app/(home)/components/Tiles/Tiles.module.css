@@ -1,0 +1,21 @@
+@reference "tailwindcss";
+
+.tiles {
+  @apply w-150 h-100 absolute rounded-tl-3xl flex flex-col gap-4 pl-4 pt-4;
+}
+
+.tiles::before, .tiles::after {
+  content: " ";
+  @apply h-5 w-5 block absolute;
+  clip-path: shape(
+    from 100% 0%,
+    line to 100% 100%,
+    line to 0% 100%,
+    curve to 100% 0% with 80% 90%
+  );
+}
+
+.tiles::before { @apply mt-91 -ml-8.5; }
+.tiles::after { @apply ml-141 -mt-8.5; }
+
+.tile-group { @apply flex gap-4 h-[50%] w-full; }
