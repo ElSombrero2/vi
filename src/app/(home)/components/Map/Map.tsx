@@ -7,11 +7,12 @@ import { useEffect, useState } from 'react';
 import { Modal } from "@/components/Modal/Modal";
 import clsx from "clsx";
 import { Protocol } from "pmtiles";
+import { District } from "@/types/district";
 
 maplibregl.setWorkerUrl("/worker.mjs");
 
-const Label = ({district, onClick}: {district: any, onClick: (value: string) => void}) => {
-   const {lng, lat} = unitsToLngLat(district.x, district.y);
+const Label = ({district, onClick}: {district: District, onClick: (value: string) => void}) => {
+   const { lng, lat } = unitsToLngLat(district.x, district.y);
    return (
       <Marker longitude={lng} latitude={lat}>
          <button
@@ -30,7 +31,11 @@ const Label = ({district, onClick}: {district: any, onClick: (value: string) => 
    )
 }
 
-export const MapWrapper = ({dis}: {dis: any}) => {
+type MapWrapperProps = {
+   districts: District[];
+}
+
+export const MapWrapper = ({ districts }: MapWrapperProps) => {
    const baseUrl = process.env.NEXT_PUBLIC_MAP_SERVER_URL;
 
    const [open, setOpen] = useState(false);
@@ -70,7 +75,7 @@ export const MapWrapper = ({dis}: {dis: any}) => {
                   source-layer="NOM_COUCHE"
                />
             </Source>
-            {dis.map((d: any) => (<Label onClick={() => {
+            {districts.map((d: District) => (<Label onClick={() => {
                if (!isTransition) {
                   if (!open) setOpen(true)
                   else {

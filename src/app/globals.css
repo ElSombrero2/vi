@@ -2,7 +2,7 @@
 
 :root {
   --night-gradient: radial-gradient(circle at 20% 10%, #900c71, #120349 150%);
-  --day-gradient: radial-gradient(circle at 20% 10%, #67a0e1, #cf85bd 150%);
+  --day-gradient: radial-gradient(circle at 20% 10%, #67a0e1, #d599c6 150%);
 }
 
 @theme {
