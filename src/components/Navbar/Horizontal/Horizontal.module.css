@@ -1,0 +1,26 @@
+@reference "tailwindcss";
+
+.top-menu { @apply w-115 min-w-115 h-full rounded-bl-4xl pb-4 pl-4; }
+
+.top-menu::before, .top-menu::after {
+  content: " ";
+  @apply h-5 w-5 block absolute;
+  clip-path: shape(
+    from 0% 0%,
+    line to 100% 0%,
+    line to 100% 100%,
+    curve to 0% 0% with 100% 0%
+  );
+}
+
+.top-menu::before { @apply -ml-9; }
+
+.top-menu::after { @apply ml-106 mt-4; }
+
+.item {
+  @apply w-12 h-full flex justify-center items-center cursor-pointer;
+}
+
+.group {
+  @apply flex justify-between;
+}

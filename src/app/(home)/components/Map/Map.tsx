@@ -1,47 +1,92 @@
 'use client';
-import Map from 'react-map-gl/maplibre';
+import { MAP_LIMITS, MAP_STYLE, unitsToLngLat } from "@/services/coords/coords";
+import Map, { Layer, Marker, Source } from 'react-map-gl/maplibre';
+import * as maplibregl from "maplibre-gl";
 import 'maplibre-gl/dist/maplibre-gl.css';
+import { useEffect, useState } from 'react';
+import { Modal } from "@/components/Modal/Modal";
+import clsx from "clsx";
+import { Protocol } from "pmtiles";
 
-const maxBounds = [[-160, -73], [100, 78]] as never;
+maplibregl.setWorkerUrl("/worker.mjs");
 
-export const MapWrapper = () => {
+const Label = ({district, onClick}: {district: any, onClick: (value: string) => void}) => {
+   const {lng, lat} = unitsToLngLat(district.x, district.y);
    return (
-      <Map
-         maxBounds={maxBounds}
-         initialViewState={{
-            longitude: -35,
-            latitude: 20,
-            zoom: 0
-         }}
-         maxZoom={5}
-         minZoom={0}
-         attributionControl={false}
-         transformRequest={(url) => {
-            const coords = url.replaceAll('custom://', '');
-            const [z, y, x] = coords.split(',');
-            const f = +z - 2;
-            return { url: `http://localhost:8000/tiles/night/${f}/${f},${y},${x}.webp` }
-         }}
-         mapStyle={{
-            version: 8,
-            sources: {
-               game: {
-                  type: 'raster',
-                  tiles: ['custom://{z},{y},{x}'],
-                  tileSize: 256,
+      <Marker longitude={lng} latitude={lat}>
+         <button
+            className={clsx(
+               'font-bold text-zinc-200 hover:cursor-pointer hover:text-candy',
+               {
+                  'text-xs': district.type === 'district',
+                  'text-4xl font-bold': district.type === 'county',
+                  'text-xl': district.type === 'region',
                }
-            },
-            layers: [
-               { id: 'bg', type: 'background', paint: { 'background-color': 'black' } },
-               { id: 'game', type: 'raster', source: 'game', paint: { 'raster-resampling': 'linear' } },
-            ],
-         }}
-         style={{
-            width: '100%',
-            height: '100%',
-            borderTopLeftRadius: '30px',
-         }}
-      >
-      </Map>
+            )} 
+            onClick={() => onClick(district.name)}>
+            {district.name}
+         </button>
+      </Marker>
+   )
+}
+
+export const MapWrapper = ({dis}: {dis: any}) => {
+   const baseUrl = process.env.NEXT_PUBLIC_MAP_SERVER_URL;
+
+   const [open, setOpen] = useState(false);
+   const [isTransition, setIsTransition] = useState(false);
+
+   useEffect(() => {
+      const protocol = new Protocol();
+      maplibregl.addProtocol("pmtiles", protocol.tile);
+      return () => {
+         maplibregl.removeProtocol('pmtiles');
+      }
+   }, []);
+
+   return (
+      <div className="w-full h-full">
+         <Map
+            maxBounds={MAP_LIMITS}
+            mapLib={maplibregl}
+            initialViewState={{
+               longitude: -26,
+               latitude: 22.5,
+               zoom: 6.2,
+            }}
+            maxZoom={10}
+            minZoom={5}
+            style={{
+               width: '100%',
+               height: '100%',
+               borderTopLeftRadius: '20px',
+            }}
+            attributionControl={false}
+         >
+            <Source id="mes-tuiles" type="raster" tileSize={1024} url={`pmtiles://${baseUrl}/leonida-${MAP_STYLE}.pmtiles`}>
+               <Layer
+                  id="debug-fill"
+                  type="raster"
+                  source-layer="NOM_COUCHE"
+               />
+            </Source>
+            {dis.map((d: any) => (<Label onClick={() => {
+               if (!isTransition) {
+                  if (!open) setOpen(true)
+                  else {
+                     setOpen(false);
+                     setTimeout(() => setOpen(true), 1000);
+                  }
+               }
+            }} key={d.name + d.id} district={d} />))}
+         </Map>
+         <Modal
+            open={open}
+            onClose={() => setOpen(false)}
+            onTransitionStart={() => setIsTransition(true)}
+            onTransitionEnd={() => setTimeout(() => setIsTransition(false), 500)}
+         >
+         </Modal>
+      </div>
    )
 }

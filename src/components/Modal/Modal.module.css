@@ -1,0 +1,53 @@
+@reference "tailwindcss";
+
+/*
+   Some CSS Witchcraft, if you wanna know how it works, make a pact with Satan before,
+   Lol, just a funny joke but you must adapt the translateY of the pin and the pseudo element
+   if you wanna change your card padding
+*/
+.image {
+   @apply rounded-3xl w-full h-full object-cover;
+}
+
+.modal {
+   @apply w-123 flex flex-col gap-4 absolute z-50 left-23 bottom-3 duration-150;
+   transition-timing-function: cubic-bezier(.59,.53,.45,1);
+   transition-property: transform visibility;
+}
+
+.close {
+   @apply transform-[translateY(100%)] pointer-events-none duration-500 invisible;
+   transition-timing-function: cubic-bezier(.69,-0.49,.45,1);
+}
+
+.card {
+   @apply w-full p-8 backdrop-blur-xl flex flex-col gap-6 text-white bg-gray-800/60 rounded-3xl pb-15;
+   --circle-size: 50px;
+   -webkit-mask: radial-gradient(circle var(--circle-size) at 50% calc(100% + 15px), transparent 97%, #000);
+   mask: radial-gradient(circle var(--circle-size) at 50% calc(100% + 15px), transparent 97%, #000);
+}
+
+.second-card {
+   @apply w-full p-8 pt-10 bg-zinc-200 rounded-3xl flex flex-col justify-center items-center;
+}
+
+.second-card::before {
+   content: ' ';
+   /* Some mystic css translation */
+   @apply bg-zinc-200 absolute -mt-60 h-12 w-34;
+   
+   /* Created on a online svg tool xD and exported as url*/
+  -webkit-mask:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 42'%3E%3Cpath d='M0 42C35 42 35 0 70 0C105 0 105 42 140 42Z'/%3E%3C/svg%3E") 
+      center / 100% 100% no-repeat;
+   mask: 
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 42'%3E%3Cpath d='M0 42C35 42 35 0 70 0C105 0 105 42 140 42Z'/%3E%3C/svg%3E")
+      center / 100% 100% no-repeat;
+}
+
+.pin {
+   @apply w-12 h-12 rounded-full
+   flex justify-center items-center absolute -mt-55;
+   background-color: var(--color-candy);
+   color: var(--color-zinc-200);
+}

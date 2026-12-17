@@ -1,0 +1,31 @@
+@reference "tailwindcss";
+
+.down-menu { @apply rounded-tr-3xl w-full min-h-100 h-100 pt-4 pr-4; }
+
+.down-menu::before, .down-menu::after {
+  content: " ";
+  @apply h-5 w-5 block absolute;
+  clip-path: shape(
+    from 0% 0%,
+    line to 0% 100%,
+    line to 100% 100%,
+    curve to 0% 0% with 0% 100%
+  );
+}
+
+.down-menu::before { @apply -mt-9; }
+
+.down-menu::after { @apply ml-20 mt-91; }
+
+.menu { @apply w-full h-full rounded-2xl p-2 flex flex-col justify-between; }
+
+.item { 
+   @apply w-full h-12 rounded-xl text-amber-50 flex
+   justify-center items-center transition-[background] cursor-pointer hover:bg-pink-500/15; 
+}
+
+.cursor { 
+  @apply h-12 w-12 rounded-xl -z-10 absolute transition-[transform] duration-400;
+  transition-timing-function: cubic-bezier(.76,.23,.25,1.1);
+  background-color: var(--color-candy);
+}

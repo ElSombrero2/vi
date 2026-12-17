@@ -1,0 +1,1039 @@
+[
+  {
+    "id": "CRIME_WEAPONS",
+    "label": "Crime & Weapons",
+    "icon": "crosshair",
+    "color": "#FF2E63",
+    "kinds": [
+      {
+        "id": "bank",
+        "icon": "landmark",
+        "color": "#FF2E63",
+        "types": [
+          {
+            "id": "Bank",
+            "icon": "landmark",
+            "color": "#FF2E63"
+          }
+        ]
+      },
+      {
+        "id": "gang",
+        "icon": "users",
+        "color": "#FF2E63",
+        "types": [
+          {
+            "id": "Gang compound",
+            "icon": "skull",
+            "color": "#FF2E63"
+          },
+          {
+            "id": "Gang operation",
+            "icon": "users",
+            "color": "#FF2E63"
+          }
+        ]
+      },
+      {
+        "id": "kittylab",
+        "icon": "flask-conical",
+        "color": "#FF2E63",
+        "types": [
+          {
+            "id": "Kitty Litter Lab",
+            "icon": "flask-conical",
+            "color": "#FF2E63"
+          }
+        ]
+      },
+      {
+        "id": "other",
+        "icon": "ellipsis",
+        "color": "#FF2E63",
+        "types": [
+          {
+            "id": "Armor Spawn",
+            "icon": "shield",
+            "color": "#FF2E63"
+          }
+        ]
+      },
+      {
+        "id": "payday",
+        "icon": "banknote",
+        "color": "#FF2E63",
+        "types": [
+          {
+            "id": "Payday loan",
+            "icon": "banknote",
+            "color": "#FF2E63"
+          }
+        ]
+      },
+      {
+        "id": "safe",
+        "icon": "vault",
+        "color": "#FF2E63",
+        "types": [
+          {
+            "id": "Safe",
+            "icon": "vault",
+            "color": "#FF2E63"
+          }
+        ]
+      },
+      {
+        "id": "shop",
+        "icon": "shopping-bag",
+        "color": "#FF2E63",
+        "types": [
+          {
+            "id": "ATM",
+            "icon": "credit-card",
+            "color": "#FF2E63"
+          },
+          {
+            "id": "Ammu-Nation",
+            "icon": "crosshair",
+            "color": "#FF2E63"
+          }
+        ]
+      },
+      {
+        "id": "smash",
+        "icon": "gem",
+        "color": "#FF2E63",
+        "types": [
+          {
+            "id": "Smash 'n' Grab",
+            "icon": "gem",
+            "color": "#FF2E63"
+          }
+        ]
+      },
+      {
+        "id": "store",
+        "icon": "store",
+        "color": "#FF2E63",
+        "types": [
+          {
+            "id": "Convenience store",
+            "icon": "store",
+            "color": "#FF2E63"
+          },
+          {
+            "id": "Liquor store",
+            "icon": "wine",
+            "color": "#FF2E63"
+          }
+        ]
+      },
+      {
+        "id": "towatm",
+        "icon": "truck",
+        "color": "#FF2E63",
+        "types": [
+          {
+            "id": "Towable ATM",
+            "icon": "truck",
+            "color": "#FF2E63"
+          }
+        ]
+      },
+      {
+        "id": "weapon",
+        "icon": "crosshair",
+        "color": "#FF2E63",
+        "types": [
+          {
+            "id": "Unique Weapon",
+            "icon": "swords",
+            "color": "#FF2E63"
+          },
+          {
+            "id": "Weapon pickup",
+            "icon": "crosshair",
+            "color": "#FF2E63"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "COLLECTIBLES",
+    "label": "Collectibles",
+    "icon": "gem",
+    "color": "#FFC93C",
+    "kinds": [
+      {
+        "id": "bottle",
+        "icon": "wine",
+        "color": "#FFC93C",
+        "types": [
+          {
+            "id": "Message in a bottle",
+            "icon": "mail",
+            "color": "#FFC93C"
+          }
+        ]
+      },
+      {
+        "id": "bridge",
+        "icon": "waypoints",
+        "color": "#FFC93C",
+        "types": [
+          {
+            "id": "Under the bridge",
+            "icon": "waypoints",
+            "color": "#FFC93C"
+          }
+        ]
+      },
+      {
+        "id": "card",
+        "icon": "spade",
+        "color": "#FFC93C",
+        "types": [
+          {
+            "id": "Americas Next Top Hooker card",
+            "icon": "spade",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Backyard Wrestling card",
+            "icon": "spade",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Collectible card",
+            "icon": "spade",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Delights card",
+            "icon": "spade",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Ed Comics card",
+            "icon": "spade",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Jack Of Hearts card",
+            "icon": "spade",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Legends Of Ratface card",
+            "icon": "spade",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Liberty City Penetrators card",
+            "icon": "spade",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Liberty City Swingers card",
+            "icon": "spade",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Liberty City Wrath card",
+            "icon": "spade",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Los Santos Corkers card",
+            "icon": "spade",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Los Santos Panic card",
+            "icon": "spade",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Los Santos Pounders card",
+            "icon": "spade",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Nine1nine card",
+            "icon": "spade",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Right Wing card",
+            "icon": "spade",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Vice City Club De Futbol card",
+            "icon": "spade",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Vice City Flamingos card",
+            "icon": "spade",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Vice City Manatees card",
+            "icon": "spade",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Vice City Narcos card",
+            "icon": "spade",
+            "color": "#FFC93C"
+          }
+        ]
+      },
+      {
+        "id": "clothing",
+        "icon": "shirt",
+        "color": "#FFC93C",
+        "types": [
+          {
+            "id": "Clothing Pickups",
+            "icon": "shirt",
+            "color": "#FFC93C"
+          }
+        ]
+      },
+      {
+        "id": "doubloon",
+        "icon": "coins",
+        "color": "#FFC93C",
+        "types": [
+          {
+            "id": "Doubloon",
+            "icon": "coins",
+            "color": "#FFC93C"
+          }
+        ]
+      },
+      {
+        "id": "flamingo",
+        "icon": "bird",
+        "color": "#FFC93C",
+        "types": [
+          {
+            "id": "Cocaine Flamingo",
+            "icon": "bird",
+            "color": "#FFC93C"
+          }
+        ]
+      },
+      {
+        "id": "loot",
+        "icon": "package-open",
+        "color": "#FFC93C",
+        "types": [
+          {
+            "id": "Yellow Loot Box",
+            "icon": "package-open",
+            "color": "#FFC93C"
+          }
+        ]
+      },
+      {
+        "id": "magazine",
+        "icon": "newspaper",
+        "color": "#FFC93C",
+        "types": [
+          {
+            "id": "Comics",
+            "icon": "book-image",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Jason's Magazine Style",
+            "icon": "newspaper",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Lucia's Magazine Style",
+            "icon": "newspaper",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Magazine",
+            "icon": "newspaper",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Magazine Tattoo",
+            "icon": "pen-tool",
+            "color": "#FFC93C"
+          }
+        ]
+      },
+      {
+        "id": "meteorite",
+        "icon": "orbit",
+        "color": "#FFC93C",
+        "types": [
+          {
+            "id": "Meteorite",
+            "icon": "orbit",
+            "color": "#FFC93C"
+          }
+        ]
+      },
+      {
+        "id": "mural",
+        "icon": "paintbrush",
+        "color": "#FFC93C",
+        "types": [
+          {
+            "id": "1010 mural",
+            "icon": "paintbrush",
+            "color": "#FFC93C"
+          }
+        ]
+      },
+      {
+        "id": "other",
+        "icon": "ellipsis",
+        "color": "#FFC93C",
+        "types": [
+          {
+            "id": "Clothing Souvenir",
+            "icon": "gift",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Clothing Sportswear",
+            "icon": "dumbbell",
+            "color": "#FFC93C"
+          },
+          {
+            "id": "Shipwreck",
+            "icon": "ship",
+            "color": "#FFC93C"
+          }
+        ]
+      },
+      {
+        "id": "package",
+        "icon": "package",
+        "color": "#FFC93C",
+        "types": [
+          {
+            "id": "Hidden package",
+            "icon": "package",
+            "color": "#FFC93C"
+          }
+        ]
+      },
+      {
+        "id": "playlist",
+        "icon": "music",
+        "color": "#FFC93C",
+        "types": [
+          {
+            "id": "Unique playlist",
+            "icon": "music",
+            "color": "#FFC93C"
+          }
+        ]
+      },
+      {
+        "id": "scoop",
+        "icon": "container",
+        "color": "#FFC93C",
+        "types": [
+          {
+            "id": "Scoop Container",
+            "icon": "container",
+            "color": "#FFC93C"
+          }
+        ]
+      },
+      {
+        "id": "streetart",
+        "icon": "palette",
+        "color": "#FFC93C",
+        "types": [
+          {
+            "id": "Ahol Street Art",
+            "icon": "palette",
+            "color": "#FFC93C"
+          }
+        ]
+      },
+      {
+        "id": "treasure",
+        "icon": "crown",
+        "color": "#FFC93C",
+        "types": [
+          {
+            "id": "Treasure",
+            "icon": "crown",
+            "color": "#FFC93C"
+          }
+        ]
+      },
+      {
+        "id": "underwater",
+        "icon": "waves",
+        "color": "#FFC93C",
+        "types": [
+          {
+            "id": "Underwater discovery",
+            "icon": "waves",
+            "color": "#FFC93C"
+          }
+        ]
+      },
+      {
+        "id": "watch",
+        "icon": "watch",
+        "color": "#FFC93C",
+        "types": [
+          {
+            "id": "Luxury Watch",
+            "icon": "watch",
+            "color": "#FFC93C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SHOPS_FOOD_LEISURE",
+    "label": "Shops, Food & Leisure",
+    "icon": "store",
+    "color": "#FF8A3D",
+    "kinds": [
+      {
+        "id": "arcade",
+        "icon": "gamepad-2",
+        "color": "#FF8A3D",
+        "types": [
+          {
+            "id": "Arcade",
+            "icon": "gamepad-2",
+            "color": "#FF8A3D"
+          },
+          {
+            "id": "Mini golf",
+            "icon": "flag",
+            "color": "#FF8A3D"
+          },
+          {
+            "id": "Pool",
+            "icon": "waves",
+            "color": "#FF8A3D"
+          }
+        ]
+      },
+      {
+        "id": "bookswap",
+        "icon": "book-open",
+        "color": "#FF8A3D",
+        "types": [
+          {
+            "id": "Book swap",
+            "icon": "book-open",
+            "color": "#FF8A3D"
+          }
+        ]
+      },
+      {
+        "id": "fence",
+        "icon": "wrench",
+        "color": "#FF8A3D",
+        "types": [
+          {
+            "id": "Fence",
+            "icon": "hand-coins",
+            "color": "#FF8A3D"
+          },
+          {
+            "id": "Pay 'n' Spray",
+            "icon": "spray-can",
+            "color": "#FF8A3D"
+          }
+        ]
+      },
+      {
+        "id": "fishing",
+        "icon": "fish",
+        "color": "#FF8A3D",
+        "types": [
+          {
+            "id": "Fishing spot",
+            "icon": "fish",
+            "color": "#FF8A3D"
+          }
+        ]
+      },
+      {
+        "id": "food",
+        "icon": "utensils",
+        "color": "#FF8A3D",
+        "types": [
+          {
+            "id": "Bar",
+            "icon": "beer",
+            "color": "#FF8A3D"
+          },
+          {
+            "id": "Café and takeout",
+            "icon": "coffee",
+            "color": "#FF8A3D"
+          },
+          {
+            "id": "Food and drink",
+            "icon": "utensils",
+            "color": "#FF8A3D"
+          },
+          {
+            "id": "Nightclub",
+            "icon": "music",
+            "color": "#FF8A3D"
+          },
+          {
+            "id": "Street food",
+            "icon": "sandwich",
+            "color": "#FF8A3D"
+          }
+        ]
+      },
+      {
+        "id": "hoop",
+        "icon": "circle-dot",
+        "color": "#FF8A3D",
+        "types": [
+          {
+            "id": "Basketball hoop",
+            "icon": "circle-dot",
+            "color": "#FF8A3D"
+          }
+        ]
+      },
+      {
+        "id": "hunting",
+        "icon": "binoculars",
+        "color": "#FF8A3D",
+        "types": [
+          {
+            "id": "Hunting",
+            "icon": "binoculars",
+            "color": "#FF8A3D"
+          }
+        ]
+      },
+      {
+        "id": "leisure",
+        "icon": "popcorn",
+        "color": "#FF8A3D",
+        "types": [
+          {
+            "id": "Cinema",
+            "icon": "clapperboard",
+            "color": "#FF8A3D"
+          },
+          {
+            "id": "Golf",
+            "icon": "flag-triangle-right",
+            "color": "#FF8A3D"
+          },
+          {
+            "id": "Gym",
+            "icon": "dumbbell",
+            "color": "#FF8A3D"
+          }
+        ]
+      },
+      {
+        "id": "meditation",
+        "icon": "flower-2",
+        "color": "#FF8A3D",
+        "types": [
+          {
+            "id": "Meditation spot",
+            "icon": "flower-2",
+            "color": "#FF8A3D"
+          }
+        ]
+      },
+      {
+        "id": "range",
+        "icon": "target",
+        "color": "#FF8A3D",
+        "types": [
+          {
+            "id": "Shooting range",
+            "icon": "target",
+            "color": "#FF8A3D"
+          }
+        ]
+      },
+      {
+        "id": "safehouse",
+        "icon": "house",
+        "color": "#FF8A3D",
+        "types": [
+          {
+            "id": "Garage",
+            "icon": "warehouse",
+            "color": "#FF8A3D"
+          },
+          {
+            "id": "Safehouse",
+            "icon": "house",
+            "color": "#FF8A3D"
+          }
+        ]
+      },
+      {
+        "id": "shop",
+        "icon": "shopping-bag",
+        "color": "#FF8A3D",
+        "types": [
+          {
+            "id": "Clothes shop",
+            "icon": "shirt",
+            "color": "#FF8A3D"
+          },
+          {
+            "id": "Electronics",
+            "icon": "cpu",
+            "color": "#FF8A3D"
+          },
+          {
+            "id": "Gas station",
+            "icon": "fuel",
+            "color": "#FF8A3D"
+          },
+          {
+            "id": "Hair salon",
+            "icon": "scissors",
+            "color": "#FF8A3D"
+          },
+          {
+            "id": "Phone Store",
+            "icon": "smartphone",
+            "color": "#FF8A3D"
+          },
+          {
+            "id": "Shoe shop",
+            "icon": "footprints",
+            "color": "#FF8A3D"
+          },
+          {
+            "id": "Tattoo parlour",
+            "icon": "pen-tool",
+            "color": "#FF8A3D"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "TRANSPORT_VEHICLES",
+    "label": "Transport & Vehicles",
+    "icon": "car",
+    "color": "#00D4D8",
+    "kinds": [
+      {
+        "id": "other",
+        "icon": "ellipsis",
+        "color": "#00D4D8",
+        "types": [
+          {
+            "id": "Car Dealership",
+            "icon": "car-front",
+            "color": "#00D4D8"
+          },
+          {
+            "id": "Car Meet",
+            "icon": "users",
+            "color": "#00D4D8"
+          },
+          {
+            "id": "Wyman Car",
+            "icon": "car",
+            "color": "#00D4D8"
+          }
+        ]
+      },
+      {
+        "id": "shop",
+        "icon": "shopping-bag",
+        "color": "#00D4D8",
+        "types": [
+          {
+            "id": "Car wash",
+            "icon": "droplets",
+            "color": "#00D4D8"
+          },
+          {
+            "id": "EV charger",
+            "icon": "plug-zap",
+            "color": "#00D4D8"
+          },
+          {
+            "id": "Mod shop",
+            "icon": "wrench",
+            "color": "#00D4D8"
+          },
+          {
+            "id": "Vehicle rental",
+            "icon": "key-round",
+            "color": "#00D4D8"
+          }
+        ]
+      },
+      {
+        "id": "transport",
+        "icon": "bus",
+        "color": "#00D4D8",
+        "types": [
+          {
+            "id": "Airport",
+            "icon": "plane",
+            "color": "#00D4D8"
+          },
+          {
+            "id": "Bus stop",
+            "icon": "bus",
+            "color": "#00D4D8"
+          },
+          {
+            "id": "Ferry",
+            "icon": "ship",
+            "color": "#00D4D8"
+          },
+          {
+            "id": "Helipad",
+            "icon": "circle-parking",
+            "color": "#00D4D8"
+          },
+          {
+            "id": "Marina",
+            "icon": "anchor",
+            "color": "#00D4D8"
+          },
+          {
+            "id": "Parking Garage",
+            "icon": "square-parking",
+            "color": "#00D4D8"
+          },
+          {
+            "id": "Station",
+            "icon": "train-front",
+            "color": "#00D4D8"
+          }
+        ]
+      },
+      {
+        "id": "vehicle",
+        "icon": "car",
+        "color": "#00D4D8",
+        "types": [
+          {
+            "id": "Standout vehicle",
+            "icon": "car",
+            "color": "#00D4D8"
+          },
+          {
+            "id": "Vehicle request",
+            "icon": "phone-call",
+            "color": "#00D4D8"
+          },
+          {
+            "id": "Vehicle spawn",
+            "icon": "car",
+            "color": "#00D4D8"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ACTIVITIES_EXPLORATION",
+    "label": "Activities & Exploration",
+    "icon": "compass",
+    "color": "#A66CFF",
+    "kinds": [
+      {
+        "id": "basejump",
+        "icon": "mountain-snow",
+        "color": "#A66CFF",
+        "types": [
+          {
+            "id": "BASE jump",
+            "icon": "mountain-snow",
+            "color": "#A66CFF"
+          },
+          {
+            "id": "Parachuting",
+            "icon": "arrow-down-to-line",
+            "color": "#A66CFF"
+          }
+        ]
+      },
+      {
+        "id": "building",
+        "icon": "building-2",
+        "color": "#A66CFF",
+        "types": [
+          {
+            "id": "City / Town",
+            "icon": "building-2",
+            "color": "#A66CFF"
+          },
+          {
+            "id": "Landmark",
+            "icon": "landmark",
+            "color": "#A66CFF"
+          }
+        ]
+      },
+      {
+        "id": "civic",
+        "icon": "siren",
+        "color": "#A66CFF",
+        "types": [
+          {
+            "id": "Fire station",
+            "icon": "flame",
+            "color": "#A66CFF"
+          },
+          {
+            "id": "Hospital",
+            "icon": "hospital",
+            "color": "#A66CFF"
+          },
+          {
+            "id": "Police station",
+            "icon": "shield-alert",
+            "color": "#A66CFF"
+          }
+        ]
+      },
+      {
+        "id": "drone",
+        "icon": "satellite",
+        "color": "#A66CFF",
+        "types": [
+          {
+            "id": "Drone race",
+            "icon": "satellite",
+            "color": "#A66CFF"
+          }
+        ]
+      },
+      {
+        "id": "easteregg",
+        "icon": "egg",
+        "color": "#A66CFF",
+        "types": [
+          {
+            "id": "Easter Egg",
+            "icon": "egg",
+            "color": "#A66CFF"
+          }
+        ]
+      },
+      {
+        "id": "event",
+        "icon": "zap",
+        "color": "#A66CFF",
+        "types": [
+          {
+            "id": "Random event",
+            "icon": "zap",
+            "color": "#A66CFF"
+          }
+        ]
+      },
+      {
+        "id": "knife",
+        "icon": "swords",
+        "color": "#A66CFF",
+        "types": [
+          {
+            "id": "Knife flight",
+            "icon": "swords",
+            "color": "#A66CFF"
+          }
+        ]
+      },
+      {
+        "id": "other",
+        "icon": "ellipsis",
+        "color": "#A66CFF",
+        "types": [
+          {
+            "id": "Side Mission",
+            "icon": "clipboard-list",
+            "color": "#A66CFF"
+          },
+          {
+            "id": "Vice City Portal",
+            "icon": "door-open",
+            "color": "#A66CFF"
+          },
+          {
+            "id": "Waink Noflusher",
+            "icon": "toilet",
+            "color": "#A66CFF"
+          }
+        ]
+      },
+      {
+        "id": "race",
+        "icon": "flag",
+        "color": "#A66CFF",
+        "types": [
+          {
+            "id": "Race",
+            "icon": "flag",
+            "color": "#A66CFF"
+          }
+        ]
+      },
+      {
+        "id": "stunt",
+        "icon": "rocket",
+        "color": "#A66CFF",
+        "types": [
+          {
+            "id": "Stunt jump",
+            "icon": "rocket",
+            "color": "#A66CFF"
+          }
+        ]
+      },
+      {
+        "id": "waink",
+        "icon": "eye",
+        "color": "#A66CFF",
+        "types": [
+          {
+            "id": "WAiNK curiosity",
+            "icon": "eye",
+            "color": "#A66CFF"
+          },
+          {
+            "id": "WAiNK landmark",
+            "icon": "eye",
+            "color": "#A66CFF"
+          },
+          {
+            "id": "WAiNK sculpture",
+            "icon": "eye",
+            "color": "#A66CFF"
+          }
+        ]
+      }
+    ]
+  }
+]

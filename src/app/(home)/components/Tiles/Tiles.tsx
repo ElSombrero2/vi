@@ -5,21 +5,23 @@ import { Info } from '../Info/Info';
 
 export const Tiles = () => {
    return (
-      <div className={clsx('image global-tiles', style['tiles'])}>
+      <div className={clsx('image global-rounded', style['tiles'])}>
          <div className={style['tile-group']}>
-            <Tile className="dark-bg">
-               <Info title="Population" dark>5,000</Info>
+            <Tile className="dark-bg rounded-xl">
+               <Info title="Area" dark>Vice City</Info>
             </Tile>
-            <Tile className="bg-pink-500">
-               <Info title="Vacancy rate" dark>12%</Info>
+            <Tile className="bg-candy rounded-xl">
+               <Info title="Location" dark>
+                  48° N, 2° E
+               </Info>
             </Tile>
          </div>
          <div className={style['tile-group']}>
-            <Tile className="bg-zinc-300">
-               <Info title="Transportation">Good</Info>
+            <Tile className="bg-zinc-200 rounded-xl">
+               <Info title="Type">Food</Info>
             </Tile>
-            <Tile className="dark-bg">
-               <Info title="Land use" dark>80%</Info>
+            <Tile className="dark-bg rounded-xl rounded-br-4xl">
+               <Info title="Region" dark>Gellhorn</Info>
             </Tile>
          </div>
       </div>

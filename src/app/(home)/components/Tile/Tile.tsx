@@ -9,7 +9,7 @@ type TileProps = {
 
 export const Tile = ({className, children}: TileProps) => {
    return (
-      <div className={clsx(className, style['tile'])}>
+      <div className={clsx(style['tile'], className)}>
          {children}
       </div>
    )

@@ -1,0 +1,41 @@
+@reference "tailwindcss";
+
+@keyframes bouncing {
+   0% {
+      transform: scale(1);
+   }
+   100% {
+      transform: scale(1.5) rotate(-10deg);
+   } 
+}
+
+.checkbox-container {
+   @apply cursor-pointer w-12 flex justify-center items-center;
+}
+
+.icon {
+   color: var(--color-zinc-200);
+}
+
+.checkbox {
+   display: none;
+}
+
+.checkbox:checked + .icon.default {
+   fill: var(--color-candy);
+   color: var(--color-candy);
+   animation: bouncing 600ms alternate-reverse;
+   animation-timing-function: cubic-bezier(.99,-0.51,.36,1.51);
+}
+
+.checked-icon {
+   display: none;
+}
+
+.checkbox:checked + .icon:not(.default) {
+   display: none;
+}
+
+.checkbox:checked + .icon:not(.default) + .checked-icon {
+   display: block;
+}

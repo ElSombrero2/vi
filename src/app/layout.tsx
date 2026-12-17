@@ -1,6 +1,9 @@
-import type { Metadata } from "next";
+import { VerticalNavbar } from "@/components/Navbar/Vertical/Vertical";
 import { Geist, Geist_Mono } from "next/font/google";
+import { Button } from "./component/Button/Button";
+import type { Metadata } from "next";
 import "./globals.css";
+import { HorizontalNavbar } from "@/components/Navbar/Horizontal/Horizontal";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -18,6 +21,7 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
+
   return (
     <html
       lang="en"
@@ -27,31 +31,19 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main className="main image">
           <div className="wrapper dark-bg">
             <div className="navbar-top">
-              <div className="w-full h-full">
-              </div>
-              <div className="image top-menu">
-                <nav className="w-full h-full dark-bg rounded-2xl">
-                </nav>
-              </div>
+              <HorizontalNavbar />
             </div>
             <div className="flex w-full h-full">
               <div className="navbar-left">
                 <div className="w-full h-full p-3 flex flex-col gap-4">
                   <div className="w-full h-14 flex text-center justify-center items-center">
-                    <p className="font-bold text-white text-3xl first-letter:text-pink-500">
-                      V I
+                    <p className="font-bold text-white text-3xl first-letter:text-candy">
+                      VI
                     </p>
                   </div>
-                  <div className="w-full h-14 bg-zinc-300 rounded-2xl"></div>
+                  <Button />
                 </div>
-                <nav className="down-menu image flex flex-col gap-4">
-                  <div className="w-full h-full dark-bg rounded-2xl p-2">
-                    <div className="w-full h-12 bg-pink-500 rounded-xl"></div>
-                  </div>
-                  <div className="w-full h-20 dark-bg rounded-2xl">
-
-                  </div>
-                </nav>
+                <VerticalNavbar />
               </div>
               {children}
             </div>
