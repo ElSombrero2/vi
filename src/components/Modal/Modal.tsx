@@ -93,7 +93,7 @@ export const Modal = ({ open, onClose, onTransitionEnd, onTransitionStart }: Mod
                      ))}
                   </div>
                </div>
-               <button className="w-[80px] bg-night rounded-2xl text-amber-50 flex flex-col justify-center items-center">
+               <button className="w-20 bg-night rounded-2xl text-amber-50 flex flex-col justify-center items-center">
                   Edit <br />
                   <MoveRight />
                </button>
