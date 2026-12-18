@@ -9,6 +9,6 @@ pre-commit:
 
     - run: npm run test:a11y'
       glob:
-        - "*.spec.ts"
-        - "*.spec.tsx"
+        - "*.ts"
+        - "*.tsx"
       stage_fixed: true
