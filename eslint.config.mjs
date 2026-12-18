@@ -13,7 +13,9 @@ const eslintConfig = defineConfig([
     "build/**",
     "next-env.d.ts",
     "node_modules",
-    "public"
+    "public",
+    "reports",
+    "test-results",
   ]),
 ]);
 
