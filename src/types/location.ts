@@ -10,7 +10,7 @@ export interface Location {
   area?: string
   region?: string
   confidence?: string
-  source_urls?: any[]
+  source_urls?: string[]
   edition?: string
   long_description: string
   screenshots: string[]

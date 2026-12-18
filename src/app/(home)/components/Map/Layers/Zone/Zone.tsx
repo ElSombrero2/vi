@@ -71,7 +71,7 @@ export const ZoneLayer = ({ id, rings, color, point, name }: ZoneLayerProps) => 
 
    return (
       <>
-         <Source id={id} type="geojson" data={polygon as any} >
+         <Source id={id} type="geojson" data={polygon} >
             <Layer {...fillLayer} />
             <Layer {...lineLayer} />
          </Source>

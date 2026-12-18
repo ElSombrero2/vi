@@ -1,5 +1,5 @@
 import clsx from "clsx";
-import { ReactElement, ReactNode } from "react";
+import { ReactNode } from "react";
 
 type InfoProps = {
    title: string;

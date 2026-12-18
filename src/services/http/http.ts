@@ -1,4 +1,4 @@
-import ky, { KyRequest } from 'ky';
+import ky from 'ky';
 
 export const Client = ky.create({
    prefix: process.env.NEXT_PUBLIC_API_URL,

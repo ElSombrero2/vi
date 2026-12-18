@@ -2,7 +2,7 @@
 import { Car, Compass, Crosshair, Gem, Store } from "lucide-react"
 import style from './Vertical.module.css';
 import clsx from "clsx";
-import { MouseEvent, useRef } from "react";
+import { MouseEvent, useRef, useState } from "react";
 
 const Items = [
    {
@@ -35,8 +35,9 @@ const Items = [
 export const VerticalNavbar = () => {
    const cursor = useRef<HTMLDivElement>(null);
    const buttons = useRef<Map<string, HTMLButtonElement | null>>(new Map());
+   const [currentId, setCurrentId] = useState(Items[0].id);
 
-   const _onClick = (e: MouseEvent) => {
+   const _onClick = (e: MouseEvent, id: string) => {
       const element = cursor.current;
       const first = buttons.current.get('ACTIVITIES_EXPLORATION');
 
@@ -47,6 +48,7 @@ export const VerticalNavbar = () => {
          const translation = target.top - init.top;
           element.style.transform = `translateY(${translation}px)`;
       }
+      setCurrentId(id);
    } 
 
    return (
@@ -56,12 +58,12 @@ export const VerticalNavbar = () => {
          <div className={clsx(style['menu'], 'dark-bg')}>
             <div ref={cursor} className={style['cursor']}></div>
             {Items.map((item) => (
-               <button onClick={_onClick}
+               <button onClick={(e) => _onClick(e, item.id)}
                   aria-label={item.label}
                   title={item.label}
                   ref={e => {buttons.current.set(item.id, e)}}
                   key={item.id}
-                  className={style.item}>
+                  className={clsx({'text-zinc-200': currentId !== item.id }, style.item, { 'text-night': currentId === item.id })}>
                   {item.icon(25)}
                </button>
             ))}

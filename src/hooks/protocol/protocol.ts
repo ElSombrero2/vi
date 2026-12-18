@@ -2,11 +2,11 @@
 import * as maplibregl from "maplibre-gl";
 import { useEffect } from "react";
 
-export const useProtocol = (name: string, loadfn: maplibregl.AddProtocolAction) => {
+export const useProtocol = (name: string, loadFn: maplibregl.AddProtocolAction) => {
    useEffect(() => {
-      maplibregl.addProtocol(name, loadfn);
+      maplibregl.addProtocol(name, loadFn);
       return () => {
          maplibregl.removeProtocol(name);
       }
-   }, []);
+   }, [name, loadFn]);
 }
