@@ -260,7 +260,7 @@
   },
   {
     "id": "landmark-002",
-    "kind": "building",
+    "kind": "transport",
     "x": 432.1,
     "y": 695.2,
     "name": "Brian's Boat Works & Marina",
@@ -292,7 +292,7 @@
   },
   {
     "id": "landmark-003",
-    "kind": "building",
+    "kind": "leisure",
     "x": 461.8,
     "y": 479.6,
     "name": "Fleeca Field",
@@ -324,7 +324,7 @@
   },
   {
     "id": "landmark-004",
-    "kind": "building",
+    "kind": "leisure",
     "x": 301,
     "y": 440.2,
     "name": "Gellhorn International Raceway",
@@ -356,7 +356,7 @@
   },
   {
     "id": "landmark-005",
-    "kind": "building",
+    "kind": "nature",
     "x": 450.3,
     "y": 364.1,
     "name": "Lake Leonida",
@@ -419,7 +419,7 @@
   },
   {
     "id": "landmark-007",
-    "kind": "building",
+    "kind": "hotel",
     "x": 573.3,
     "y": 492,
     "name": "Ocean View Hotel",
@@ -451,7 +451,7 @@
   },
   {
     "id": "landmark-008",
-    "kind": "building",
+    "kind": "nature",
     "x": 404.8,
     "y": 312.9,
     "name": "Mount Kalaga National Park",
@@ -513,7 +513,7 @@
   },
   {
     "id": "landmark-010",
-    "kind": "building",
+    "kind": "leisure",
     "x": 502.5,
     "y": 498.6,
     "name": "Sahara Arena",
@@ -1308,7 +1308,7 @@
   },
   {
     "id": "marina-001",
-    "kind": "transport",
+    "kind": "leisure",
     "x": 431.3,
     "y": 692.7,
     "name": "Key Lento Marina Club",
@@ -1340,7 +1340,7 @@
   },
   {
     "id": "golf-001",
-    "kind": "leisure",
+    "kind": "building",
     "x": 535,
     "y": 439.5,
     "name": "Leaf Links Golf Club",
@@ -1402,7 +1402,7 @@
   },
   {
     "id": "bar-001",
-    "kind": "food",
+    "kind": "leisure",
     "x": 491.8,
     "y": 475.3,
     "name": "Hoodwinks Bar",
@@ -1748,7 +1748,7 @@
   },
   {
     "id": "food-and-drink-008",
-    "kind": "food",
+    "kind": "hotel",
     "x": 572.7,
     "y": 493.6,
     "name": "Seven Seas Seafood",
@@ -1780,7 +1780,7 @@
   },
   {
     "id": "food-and-drink-009",
-    "kind": "food",
+    "kind": "shop",
     "x": 572.1,
     "y": 499.6,
     "name": "Bobby Hurricane's",
@@ -1810,7 +1810,7 @@
   },
   {
     "id": "food-and-drink-010",
-    "kind": "food",
+    "kind": "shop",
     "x": 500.1,
     "y": 463.9,
     "name": "Perkins Deli",
@@ -1906,7 +1906,7 @@
   },
   {
     "id": "landmark-026",
-    "kind": "building",
+    "kind": "shop",
     "x": 500.1,
     "y": 459.8,
     "name": "Vice Vinyl",
@@ -2002,7 +2002,7 @@
   },
   {
     "id": "convenience-store-005",
-    "kind": "store",
+    "kind": "shop",
     "x": 480.5,
     "y": 464,
     "name": "Vetiver Minimarket",
@@ -2064,7 +2064,7 @@
   },
   {
     "id": "landmark-027",
-    "kind": "building",
+    "kind": "shop",
     "x": 420.3,
     "y": 712.6,
     "name": "Wonder Whale",
@@ -2313,7 +2313,7 @@
   },
   {
     "id": "landmark-032",
-    "kind": "building",
+    "kind": "leisure",
     "x": 496.1,
     "y": 489.3,
     "name": "Galina Ballet Opera House",
@@ -2345,7 +2345,7 @@
   },
   {
     "id": "landmark-033",
-    "kind": "building",
+    "kind": "civic",
     "x": 476.6,
     "y": 513.2,
     "name": "El Gabeto Center",
@@ -2407,7 +2407,7 @@
   },
   {
     "id": "landmark-035",
-    "kind": "building",
+    "kind": "transport",
     "x": 301.7,
     "y": 369.4,
     "name": "Bocamar Bridge",
@@ -2439,7 +2439,7 @@
   },
   {
     "id": "landmark-036",
-    "kind": "building",
+    "kind": "transport",
     "x": 533.2,
     "y": 506.2,
     "name": "Star Island Bridge",
@@ -2469,7 +2469,7 @@
   },
   {
     "id": "landmark-037",
-    "kind": "building",
+    "kind": "transport",
     "x": 508.7,
     "y": 478.7,
     "name": "Rivo Bridge",
@@ -2499,7 +2499,7 @@
   },
   {
     "id": "landmark-038",
-    "kind": "building",
+    "kind": "transport",
     "x": 496.4,
     "y": 533.3,
     "name": "Catalan Boulevard Bridge",
@@ -2655,7 +2655,7 @@
   },
   {
     "id": "safehouse-004",
-    "kind": "building",
+    "kind": "safehouse",
     "x": 573.2,
     "y": 462.3,
     "name": "Y Vice City Hotel",
@@ -4126,7 +4126,7 @@
   },
   {
     "id": "gym-001",
-    "kind": "leisure",
+    "kind": "shop",
     "x": 556.4,
     "y": 456.8,
     "name": "Ajax Gym",
@@ -5019,7 +5019,7 @@
   },
   {
     "id": "convenience-store-009",
-    "kind": "store",
+    "kind": "shop",
     "x": 477,
     "y": 309.8,
     "name": "Trotman's Super Market",
@@ -20697,7 +20697,7 @@
   },
   {
     "id": "cafe-takeout-052",
-    "kind": "food",
+    "kind": "building",
     "x": 560.7,
     "y": 472.4,
     "name": "Lickety Split",
@@ -160931,7 +160931,7 @@
   },
   {
     "id": "hospital-008",
-    "kind": "civic",
+    "kind": "building",
     "x": 449.375,
     "y": 673.96875,
     "name": "Hamilton Private Health Clinic",
@@ -242489,7 +242489,7 @@
   },
   {
     "id": "car-dealership-003",
-    "kind": "other",
+    "kind": "building",
     "x": 460.5,
     "y": 566.15625,
     "name": "Marlin Motors",

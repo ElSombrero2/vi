@@ -1,7 +1,7 @@
 import clsx from 'clsx';
 import style from './Tiles.module.css';
-import { Tile } from '../Tile/Tile';
-import { Info } from '../Info/Info';
+import { Tile } from './Tile/Tile';
+import { Info } from './Info/Info';
 
 export const Tiles = () => {
    return (

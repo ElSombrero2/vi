@@ -258,7 +258,7 @@
   },
   {
     "id": "convenience-store-005",
-    "kind": "store",
+    "kind": "shop",
     "x": 480.5,
     "y": 464,
     "name": "Vetiver Minimarket",
@@ -384,7 +384,7 @@
   },
   {
     "id": "convenience-store-009",
-    "kind": "store",
+    "kind": "shop",
     "x": 477,
     "y": 309.8,
     "name": "Trotman's Super Market",

@@ -1,0 +1,27 @@
+{
+  "CRIME_WEAPONS": {
+    "icon": "crosshair",
+    "label": "Crime & Weapons",
+    "color": "#FF2E63"
+  },
+  "COLLECTIBLES": {
+    "icon": "gem",
+    "label": "Collectibles",
+    "color": "#FFC93C"
+  },
+  "SHOPS_FOOD_LEISURE": {
+    "icon": "store",
+    "label": "Shops, Food & Leisure",
+    "color": "#FF8A3D"
+  },
+  "TRANSPORT_VEHICLES": {
+    "icon": "car",
+    "label": "Transport & Vehicles",
+    "color": "#00D4D8"
+  },
+  "ACTIVITIES_EXPLORATION": {
+    "icon": "compass",
+    "label": "Activities & Exploration",
+    "color": "#A66CFF"
+  }
+}

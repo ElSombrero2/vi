@@ -22,7 +22,7 @@
 .navbar-left { @apply h-full w-20 min-w-20 flex flex-col absolute z-10; }
 
 .image, .global-rounded::before, .global-rounded::after {
-  background: url(/bg.webp) fixed;
+  background: url(/bg.png) fixed;
   background-attachment: fixed;
   background-size: cover;
   background-repeat: no-repeat;

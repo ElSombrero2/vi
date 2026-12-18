@@ -421,7 +421,7 @@
   },
   {
     "id": "golf-001",
-    "kind": "leisure",
+    "kind": "building",
     "x": 535,
     "y": 439.5,
     "name": "Leaf Links Golf Club",
@@ -451,7 +451,7 @@
   },
   {
     "id": "bar-001",
-    "kind": "food",
+    "kind": "leisure",
     "x": 491.8,
     "y": 475.3,
     "name": "Hoodwinks Bar",
@@ -637,7 +637,7 @@
   },
   {
     "id": "food-and-drink-008",
-    "kind": "food",
+    "kind": "hotel",
     "x": 572.7,
     "y": 493.6,
     "name": "Seven Seas Seafood",
@@ -669,7 +669,7 @@
   },
   {
     "id": "food-and-drink-009",
-    "kind": "food",
+    "kind": "shop",
     "x": 572.1,
     "y": 499.6,
     "name": "Bobby Hurricane's",
@@ -699,7 +699,7 @@
   },
   {
     "id": "food-and-drink-010",
-    "kind": "food",
+    "kind": "shop",
     "x": 500.1,
     "y": 463.9,
     "name": "Perkins Deli",
@@ -1355,7 +1355,7 @@
   },
   {
     "id": "gym-001",
-    "kind": "leisure",
+    "kind": "shop",
     "x": 556.4,
     "y": 456.8,
     "name": "Ajax Gym",
@@ -12285,7 +12285,7 @@
   },
   {
     "id": "cafe-takeout-052",
-    "kind": "food",
+    "kind": "building",
     "x": 560.7,
     "y": 472.4,
     "name": "Lickety Split",

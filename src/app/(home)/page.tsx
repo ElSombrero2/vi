@@ -1,20 +1,21 @@
 import clsx from 'clsx';
 import style from './home.module.css';
 import { Tiles } from './components/Tiles/Tiles';
-import { MapWrapper } from './components/Map/Map';
-import { District } from '@/types/district';
+import { MapWrapper } from './components/Map/Wrapper';
+import { Zones } from '@/types/zone';
+import { Client } from '@/services/http/http';
 
 export const instant = false;
 
 export default async function Home() {
-  const url = process.env.NEXT_PUBLIC_API_URL;
-  const response = await fetch(`${url}/districts.json`);
-  const districts: District[] = await response.json();
+  const response = await Client.get<Zones>('/zones');
 
   return (
     <div className={clsx('flex justify-end items-end', style['main-content'])}>
       <div className="w-full h-full">
-        <MapWrapper districts={districts} />
+        <MapWrapper
+          zones={await response.json()}
+        />
       </div>
       <Tiles />
     </div>
