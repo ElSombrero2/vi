@@ -10,7 +10,7 @@
 }
 
 .modal {
-   @apply w-123 flex flex-col gap-4 absolute z-50 left-23 bottom-3 duration-150;
+   @apply w-123 flex flex-col gap-4 absolute z-50 left-23 bottom-3 duration-150 bg-transparent;
    transition-timing-function: cubic-bezier(.59,.53,.45,1);
    transition-property: transform visibility;
 }

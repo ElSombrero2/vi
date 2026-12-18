@@ -8,6 +8,8 @@ import { MapConfig } from "@/services/map/config";
 import { WorldMap } from "./Map";
 import { ZoneLayer } from "./Layers/Zone/Zone";
 import { Zones } from '@/types/zone';
+import { Modal } from '@/components/Modal/Modal';
+import { useState } from 'react';
 
 maplibregl.setWorkerUrl("/worker.mjs");
 
@@ -17,10 +19,11 @@ type MapWrapperProps = {
 
 export const MapWrapper = ({ zones }: MapWrapperProps) => {
    useProtocol("pmtiles", new Protocol().tile);
+   const [open, setOpen] = useState(false);
 
    return (
       <div className="w-full h-full">
-         <Map {...MapConfig}>
+         <Map {...MapConfig} onClick={() => setOpen(true)}>
             <WorldMap />
             {zones.regions.map((d) => (<ZoneLayer
                key={`${d.name}-${d.type}`}
@@ -34,6 +37,7 @@ export const MapWrapper = ({ zones }: MapWrapperProps) => {
                }}
             />))}
          </Map>
+         <Modal open={open} onClose={() => setOpen(false)}  />
       </div>
    )
 }

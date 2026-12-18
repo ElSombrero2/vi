@@ -10,7 +10,7 @@ type CheckboxProps = {
 
 export const IconCheckbox = ({className, title, checkedIcon, icon, ...props}: CheckboxProps) => {
    return (
-      <label title={title} className={clsx(style['checkbox-container'])}>
+      <label title={title} htmlFor={props.id} className={clsx(style['checkbox-container'], className)}>
          <input
             {...props}
             type="checkbox"

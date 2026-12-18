@@ -1,12 +1,12 @@
 'use client';
 import Image from "next/image";
 import style from "./Modal.module.css";
-import { LucideX, MapPin, MoveLeft, MoveRight } from "lucide-react";
+import { LucideX, MapPin, MoveRight } from "lucide-react";
 import clsx from "clsx";
 import { images, users } from "./__mock__/mock";
 
 type ModalProps = {
-   open: boolean;
+   open?: boolean;
    onClose?: () => void;
    onTransitionStart?: () => void;
    onTransitionEnd?: () => void;
@@ -14,7 +14,9 @@ type ModalProps = {
 
 export const Modal = ({ open, onClose, onTransitionEnd, onTransitionStart }: ModalProps) => {
    return (
-      <div
+      <dialog
+         aria-label="Informative dialog"
+         aria-modal={open}
          className={clsx(style['modal'], { [style['close']]: !open })}
          onTransitionStart={onTransitionStart}
          onTransitionEnd={onTransitionEnd}>
@@ -31,39 +33,48 @@ export const Modal = ({ open, onClose, onTransitionEnd, onTransitionStart }: Mod
                   </p>
                </div>
                <button
+                  aria-label="Close the dialog"
                   onClick={() => onClose && onClose()}
                   className="hover:text-candy cursor-pointer active:text-pink-800">
                   <LucideX />
                </button>
             </div>
             {images.length && <div className="images flex gap-4 h-65">
-               <Image src={images[0]}
-                  alt="Image"
-                  className={style['image']}
-                  width={1290}
-                  height={720}
-               />
-               <div className="w-full flex flex-col gap-4">
-                  {images.length > 2 && <div className="flex h-full gap-4">
-                     <Image src={images[2]}
-                        alt="Image"
-                        className={style['image']}
-                        width={1290}
-                        height={720}
-                     />
-                     <Image src={images[3]}
-                        alt="Image"
-                        className={style['image']}
-                        width={1290}
-                        height={720}
-                     />
-                  </div>}
-                  {images.length > 1 && <Image src={images[1]}
-                     alt="Image"
+               <figure>
+                  <Image src={images[0]}
+                     alt="image-1"
                      className={style['image']}
                      width={1290}
                      height={720}
-                  />}
+                  />
+               </figure>
+               <div className="w-full flex flex-col gap-4">
+                  {images.length > 2 && <div className="flex h-full gap-4">
+                     <figure>
+                        <Image src={images[2]}
+                           alt="image-2"
+                           className={style['image']}
+                           width={1290}
+                           height={720}
+                        />
+                     </figure>
+                     <figure>
+                        <Image src={images[3]}
+                           alt="image-3"
+                           className={style['image']}
+                           width={1290}
+                           height={720}
+                        />
+                     </figure>
+                  </div>}
+                  {images.length > 1 && <figure>
+                     <Image src={images[1]}
+                        alt="image-4"
+                        className={style['image']}
+                        width={1290}
+                        height={720}
+                     />
+                  </figure>}
                </div>
             </div>}
             
@@ -85,7 +96,7 @@ export const Modal = ({ open, onClose, onTransitionEnd, onTransitionStart }: Mod
                      {users.slice(0, 5).map((i) => (
                         <Image key={i}
                            src={i}
-                           alt="Image"
+                           alt=""
                            className="w-10 h-10 rounded-2xl -mr-3 border-2 border-zinc-200"
                            width={1290}
                            height={720}
@@ -93,12 +104,12 @@ export const Modal = ({ open, onClose, onTransitionEnd, onTransitionStart }: Mod
                      ))}
                   </div>
                </div>
-               <button className="w-20 bg-night rounded-2xl text-amber-50 flex flex-col justify-center items-center">
+               <button aria-label="Edit the current information" className="w-20 bg-night rounded-2xl text-amber-50 flex flex-col justify-center items-center">
                   Edit <br />
                   <MoveRight />
                </button>
             </div>
          </div>
-      </div>
+      </dialog>
    )
 }

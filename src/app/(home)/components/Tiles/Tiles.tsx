@@ -11,7 +11,7 @@ export const Tiles = () => {
                <Info title="Area" dark>Vice City</Info>
             </Tile>
             <Tile className="bg-candy rounded-xl">
-               <Info title="Location" dark>
+               <Info title="Location">
                   48° N, 2° E
                </Info>
             </Tile>
